@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="363.0" prefWidth="521.0" style="-fx-background-color: #708090;" xmlns="http://javafx.com/javafx/10.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project1_algo.FXMLDocumentController">
+    <children>
+        <Pane layoutX="-20.0" layoutY="-1.0" prefHeight="410.0" prefWidth="284.0" style="-fx-background-color: #0000b3;">
+            <children>
+                <Button fx:id="graphic" layoutX="87.0" layoutY="330.0" mnemonicParsing="false" onAction="#Show_table" prefHeight="42.0" prefWidth="125.0" text="Graphic">
+                    <font>
+                        <Font size="19.0" />
+                    </font>
+                </Button>
+            </children>
+        </Pane>
+        <Button fx:id="cf" layoutX="66.0" layoutY="55.0" mnemonicParsing="false" onAction="#open_file" prefHeight="42.0" prefWidth="125.0" text="Choose File">
+            <font>
+                <Font size="19.0" />
+            </font></Button>
+        <Button fx:id="input" layoutX="66.0" layoutY="213.0" mnemonicParsing="false" onAction="#handleButtonAction" prefHeight="42.0" prefWidth="125.0" text="Play">
+            <font>
+                <Font size="19.0" />
+            </font></Button>
+        <TextField fx:id="tin" alignment="CENTER" layoutX="85.0" layoutY="156.0" prefHeight="42.0" prefWidth="87.0">
+            <font>
+                <Font size="19.0" />
+            </font></TextField>
+        <Button fx:id="res" layoutX="68.0" layoutY="270.0" mnemonicParsing="false" onAction="#res" prefHeight="42.0" prefWidth="125.0" text="Restart">
+            <font>
+                <Font size="19.0" />
+            </font></Button>
+        <ListView fx:id="lsinput" layoutX="284.0" layoutY="57.0" prefHeight="328.0" prefWidth="87.0" />
+        <ListView fx:id="lsoutput" layoutX="398.0" layoutY="97.0" prefHeight="287.0" prefWidth="87.0" />
+        <TextField fx:id="mxx" alignment="CENTER" editable="false" layoutX="398.0" layoutY="57.0" prefHeight="39.0" prefWidth="87.0" />
+        <Label alignment="CENTER" layoutX="284.0" layoutY="8.0" prefHeight="39.0" prefWidth="87.0" text="Input" textFill="WHITE">
+            <font>
+                <Font size="19.0" />
+            </font>
+        </Label>
+        <Label alignment="CENTER" layoutX="398.0" layoutY="8.0" prefHeight="39.0" prefWidth="87.0" text="MAX_LED" textFill="WHITE">
+            <font>
+                <Font size="19.0" />
+            </font>
+        </Label>
+        <Label alignment="CENTER" layoutX="23.0" layoutY="8.0" prefHeight="39.0" prefWidth="196.0" text="Welcome To Project #1" textFill="WHITE">
+            <font>
+                <Font size="19.0" />
+            </font>
+        </Label>
+        <Label alignment="CENTER" layoutX="15.0" layoutY="111.0" prefHeight="39.0" prefWidth="213.0" text="Enter The number of led" textFill="WHITE">
+            <font>
+                <Font size="19.0" />
+            </font>
+        </Label>
+    </children>
+</AnchorPane>
